@@ -1,0 +1,14 @@
+project:
+  name: AI Agent Workflow Studio
+  version: 0.1.0
+  mode: local_rule_based
+
+workflow:
+  max_titles: 10
+  review_min_score: 80
+  default_platform: 小红书
+  default_audience: 知识工作者、学生、个人创作者
+
+style:
+  tone: 专业、清晰、有结构、有传播力
+  output_language: zh-CN
